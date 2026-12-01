@@ -9,7 +9,7 @@ last_name: Chang
 contact_note: >
   Feel free to reach out for research collaborations or discussions about trustworthy ML.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Hongyan Chang (常红燕), postdoctoral researcher at FAIR, Meta. Research in AI security, agentic security, model distillation detection, provenance, and privacy auditing.
+  Hongyan Chang (常红燕), Research Scientist at FAIR, Meta. Research in AI security, agentic security, model distillation detection, provenance, and privacy auditing.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

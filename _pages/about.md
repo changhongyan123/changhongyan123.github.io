@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 research_groups: true
-# subtitle: Postdoc at FAIR, Meta. Trustworthy Machine Learning. Privacy & LLMs.
+# subtitle: Research Scientist at FAIR, Meta. Trustworthy Machine Learning. Privacy & LLMs.
 
 profile:
   align: right
@@ -30,7 +30,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am **Hongyan Chang (常红燕)**, a postdoctoral researcher at FAIR, Meta, in the [Content Seal team](https://facebookresearch.github.io/content-seal/). My research focuses on **AI security**, particularly **agentic security**, **data and model distillation**, and **model provenance**. I study how AI systems can be attacked, how training data and model capabilities are reused, and how we can detect and mitigate these risks.
+I am **Hongyan Chang (常红燕)**, a Research Scientist at FAIR, Meta, in the [Content Seal team](https://facebookresearch.github.io/content-seal/). My research focuses on **AI security**, particularly **agentic security**, **data and model distillation**, and **model provenance**. I study how AI systems can be attacked, how training data and model capabilities are reused, and how we can detect and mitigate these risks.
 
 Before joining Meta, I was a postdoctoral researcher at MBZUAI working with [Prof. Ting Yu](https://mbzuai.ac.ae/study/faculty/ting-yu/). I obtained my Ph.D. in Computer Science from the National University of Singapore, advised by [Prof. Reza Shokri](https://www.comp.nus.edu.sg/~reza/). I received my bachelor's degree in 2018 from the University of Electronic Science and Technology of China (UESTC).
 
